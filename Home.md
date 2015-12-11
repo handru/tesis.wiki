@@ -1,2 +1,3 @@
 Welcome to the tesis wiki!
-![](http://i.imgur.com/ZcSzUj6.gifv)
+
+[Actividad del proyecto](http://i.imgur.com/ZcSzUj6.gifv)
